@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="kn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ಆಹಾರ ವಿಹಾರ</title>
+<link rel="preload" as="image" href="img/hero.jpg">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!--LOGO-->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
+ <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+ <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+ <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+ <symbol id="i-l" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+ <symbol id="i-r" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+ <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+ <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></symbol>
+ <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4v16l13-8z"/></symbol>
+ <symbol id="i-pause" viewBox="0 0 24 24"><path d="M7 4h4v16H7zM14 4h4v16h-4z"/></symbol>
+ <symbol id="i-share" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></symbol>
+ <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+ <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+</svg>
+
+<header class="top" id="top">
+ <div class="wrap">
+  <div class="mast">
+   <button class="ib" id="menuBtn" aria-label="ಮೆನು"><svg><use href="#i-menu"/></svg></button>
+   <svg class="logo" viewBox="0 0 171 38" role="img" aria-label="ಪ್ರಜಾವಾಣಿ"><use href="#pv-logo"/></svg>
+   <span class="sep" aria-hidden="true"></span>
+   <span class="brand">ಆಹಾರ ವಿಹಾರ</span>
+   <span class="sp"></span>
+   <button class="dabbtn" id="dabBtn" aria-haspopup="dialog"><svg class="mini" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#b9c0c4"/><circle cx="20" cy="20" r="5" fill="#3b2a22"/><g><circle cx="20" cy="7" r="5" fill="#b3261e"/><circle cx="30.2" cy="11.9" r="5" fill="#f2b705"/><circle cx="32.7" cy="23" r="5" fill="#2b7a4b"/><circle cx="25.6" cy="31.7" r="5" fill="#efe6d2"/><circle cx="14.4" cy="31.7" r="5" fill="#e6b54a"/><circle cx="7.3" cy="23" r="5" fill="#9a7a4a"/><circle cx="9.8" cy="11.9" r="5" fill="#c98a2a"/></g></svg><span>ವಿಭಾಗಗಳು</span></button>
+   <button class="ib" id="searchBtn" aria-label="ಹುಡುಕಿ"><svg><use href="#i-search"/></svg></button>
+   <a class="cta hide-s" href="#contests">ಸ್ಪರ್ಧೆಗಳು</a>
+  </div>
+ </div>
+</header>
+
+<main>
+ <section class="hero" aria-labelledby="h1">
+  <img src="img/hero.jpg" alt="ಬಾಳೆ ಎಲೆಯ ಮೇಲೆ ಬಡಿಸಿದ ದಕ್ಷಿಣ ಭಾರತದ ಹಬ್ಬದೂಟ: ಅನ್ನ, ಪಲ್ಯ, ಕೋಸಂಬರಿ, ಜಿಲೇಬಿ, ವಡೆ ಮತ್ತು ಪಾಯಸ">
+  <div class="wrap hero-in">
+   <div class="htxt">
+    <span class="kick">ಡಿಸೆಂಬರ್ ವಿಶೇಷ: ಹಬ್ಬದೂಟ ಮತ್ತು ಅವರೆ ಹಂಗಾಮು</span>
+    <h1 id="h1">ಆಹಾರ ವಿಹಾರ</h1>
+    <p>ಕರುನಾಡಿನ ಅಡುಗೆಮನೆಗಳಿಂದ ಜಗತ್ತಿನ ಮೇಜಿನವರೆಗೆ. ಒಗ್ಗರಣೆ ಡಬ್ಬಿಯನ್ನು ತಿರುಗಿಸಿ, ನಿಮ್ಮ ರುಚಿಯ ವಿಭಾಗ ಆರಿಸಿ.</p>
+   </div>
+   <nav class="dn" id="dnHero" aria-label="ಆಹಾರ ವಿಭಾಗಗಳು"></nav>
+   <div class="dpan" id="dpHero" aria-live="polite"></div>
+  </div>
+ </section>
+
+ <div class="wrap"><div class="rings" id="rings" aria-label="ವೆಬ್ ಸ್ಟೋರಿಗಳು"></div></div>
+
+ <section class="sec wrap" aria-labelledby="h-lead">
+  <div class="sh"><div><h2 id="h-lead">ಇಂದಿನ ಓದು</h2><p>ಸಂಪಾದಕರ ಆಯ್ಕೆ: ಈ ವಾರದ ರೆಸಿಪಿ ಮತ್ತು ಕಥೆಗಳು</p></div></div>
+  <div class="lead" id="lead"></div>
+ </section>
+
+ <section class="sec wrap" id="explore" aria-labelledby="h-ex">
+  <div class="sh"><div><h2 id="h-ex">ರುಚಿ ಭಂಡಾರ</h2><p id="exDesc">ಏಳು ವಿಭಾಗ, ಮೂವತ್ತಕ್ಕೂ ಹೆಚ್ಚು ಉಪವಿಭಾಗ. ಒಂದನ್ನು ಆರಿಸಿ.</p></div></div>
+  <div class="tabs" id="tabs" role="group" aria-label="ವಿಭಾಗಗಳು"></div>
+  <div class="chips" id="chips" role="group" aria-label="ಉಪವಿಭಾಗಗಳು"></div>
+  <div class="grid" id="grid"></div>
+ </section>
+
+ <section class="sec wrap" id="webstories" aria-labelledby="h-ws">
+  <div class="sh"><div><h2 id="h-ws">ವೆಬ್ ಸ್ಟೋರಿಗಳು</h2><p>ಐದು ಸ್ಲೈಡ್‌ನಲ್ಲಿ ಒಂದು ರುಚಿ ಪಯಣ. ತಟ್ಟಿ, ಸ್ವೈಪ್ ಮಾಡಿ.</p></div></div>
+  <div class="ws" id="ws"></div>
+  <div class="ctrl"><button class="ib" data-sc="-1" aria-label="ಹಿಂದಕ್ಕೆ"><svg><use href="#i-l"/></svg></button><button class="ib" data-sc="1" aria-label="ಮುಂದಕ್ಕೆ"><svg><use href="#i-r"/></svg></button></div>
+ </section>
+
+ <section class="band vids" id="videos" aria-labelledby="h-v">
+  <div class="wrap">
+   <div class="sh"><div><h2 id="h-v">ಅಡುಗೆಮನೆ ವಿಡಿಯೋ</h2><p>ಹಂತ ಹಂತವಾಗಿ ನೋಡಿ, ಅಧ್ಯಾಯಕ್ಕೆ ಜಿಗಿಯಿರಿ.</p></div></div>
+   <div class="player">
+    <div>
+     <div class="screen" id="screen">
+      <img id="vImg" alt="">
+      <div class="cap" id="vCap"></div>
+      <button class="bigplay" id="bigPlay" aria-label="ಪ್ಲೇ"><svg><use href="#i-play"/></svg></button>
+      <div class="pbar"><button class="ib" id="vToggle" aria-label="ಪ್ಲೇ"><svg><use href="#i-play"/></svg></button><span id="vTime">0:00</span><div class="prog" id="vProg" role="slider" aria-label="ವಿಡಿಯೋ ಪ್ರಗತಿ" tabindex="0"><b id="vBar"></b></div><span id="vDur">0:00</span></div>
+     </div>
+     <div class="vt"><h3 id="vTitle"></h3><p id="vMeta"></p><div class="chap" id="vChap"></div></div>
+     <p class="note">ಮಾದರಿ ಪ್ರಿವ್ಯೂ: ಅಧ್ಯಾಯಗಳು ರೆಸಿಪಿಯ ಹಂತಗಳಿಂದ ಬಂದಿವೆ. ಪ್ರಕಟಣೆಗೆ ಮುನ್ನ ನಿಜವಾದ ವಿಡಿಯೋ ಸೇರಿಸಬೇಕು.</p>
+    </div>
+    <div class="plist" id="plist"></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="sec wrap" aria-labelledby="h-season">
+  <div class="season">
+   <div class="ph"><img src="img/avare.jpg" alt="ಸಿಪ್ಪೆ ಬಿಡಿಸಿದ ಅವರೆಕಾಯಿ ಮತ್ತು ಹಸಿರು ಕಾಳು" loading="lazy"></div>
+   <div>
+    <span class="kick">ಋತುಮಾನದ ರುಚಿ</span>
+    <h2 id="h-season">ಡಿಸೆಂಬರ್ ತಟ್ಟೆಯಲ್ಲಿ ಏನಿದೆ?</h2>
+    <p>ಚಳಿ ಶುರುವಾದರೆ ಹಳೆ ಮೈಸೂರಿನ ಅಡುಗೆಮನೆಗಳಲ್ಲಿ ಅವರೆಯ ಘಮ. ಮಾರುಕಟ್ಟೆಯಲ್ಲಿ ಈ ತಿಂಗಳು ಹೇರಳವಾಗಿ ಸಿಗುವವು:</p>
+    <ul class="prod">
+     <li><b>ಅವರೆಕಾಯಿ</b>ಸಾರು, ಉಪ್ಪಿಟ್ಟು, ರೊಟ್ಟಿ</li>
+     <li><b>ಬೆಟ್ಟದ ನೆಲ್ಲಿಕಾಯಿ</b>ರಸ, ಉಪ್ಪಿನಕಾಯಿ</li>
+     <li><b>ಗೆಣಸು</b>ಬೇಯಿಸಿ, ಸುಟ್ಟು, ಪಲ್ಯ</li>
+     <li><b>ಹಸಿ ಕಡಲೆಕಾಯಿ</b>ಬೇಯಿಸಿದ ಕಡಲೆಕಾಯಿ</li>
+     <li><b>ಮೂಲಂಗಿ</b>ಸಾಂಬಾರ್, ಪರೋಟ</li>
+     <li><b>ಕಿತ್ತಳೆ</b>ಕೊಡಗಿನ ಕಿತ್ತಳೆ ಕಾಲ</li>
+    </ul>
+    <div class="hbtns"><button class="btn k" data-open="avarekai">ಅವರೆ ಸಾರು ರೆಸಿಪಿ</button><button class="btn t" data-ws="ws-season">ವೆಬ್ ಸ್ಟೋರಿ ನೋಡಿ</button></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="band play" id="play" aria-labelledby="h-play">
+  <div class="wrap">
+   <div class="sh"><div><h2 id="h-play">ಆಡಿ, ಕಲಿಯಿರಿ, ಅಡುಗೆ ಮಾಡಿ</h2><p>ಇಂದಿನ ಅಡುಗೆ ಆಯ್ಕೆ, ಒಗ್ಗರಣೆ ಡಬ್ಬಿಯ ಪರಿಚಯ, ರಸಪ್ರಶ್ನೆ ಮತ್ತು ಓದುಗರ ಸಮೀಕ್ಷೆ.</p></div></div>
+   <div class="pg">
+    <div class="box" id="picker">
+     <h3>ಇಂದೇನು ಅಡುಗೆ?</h3><p>ಹೊತ್ತು, ಆಹಾರ ಪದ್ಧತಿ ಮತ್ತು ಸಮಯ ಆರಿಸಿ.</p>
+     <div class="seg" data-k="meal"><label>ಹೊತ್ತು</label><button data-v="b">ಬೆಳಗಿನ ತಿಂಡಿ</button><button data-v="l">ಮಧ್ಯಾಹ್ನ</button><button data-v="s">ಸಂಜೆ</button><button data-v="d">ರಾತ್ರಿ</button></div>
+     <div class="seg" data-k="diet"><label>ಆಹಾರ</label><button data-v="v">ಸಸ್ಯಾಹಾರ</button><button data-v="a">ಯಾವುದಾದರೂ</button></div>
+     <div class="seg" data-k="time"><label>ಸಮಯ</label><button data-v="20">20 ನಿಮಿಷದೊಳಗೆ</button><button data-v="45">45 ನಿಮಿಷ</button><button data-v="999">ಎಷ್ಟಾದರೂ</button></div>
+     <div class="pick" id="pickOut" aria-live="polite"></div>
+    </div>
+    <div class="box">
+     <h3>ಒಗ್ಗರಣೆ ಡಬ್ಬಿ ತೆರೆಯಿರಿ</h3><p>ಪ್ರತಿ ಬಟ್ಟಲನ್ನು ಒತ್ತಿ: ಯಾವುದು, ಯಾವಾಗ, ಎಷ್ಟು.</p>
+     <div class="dab"><svg viewBox="0 0 220 220" id="dabSvg" role="group" aria-label="ಒಗ್ಗರಣೆ ಡಬ್ಬಿ"></svg><div class="dinfo" id="dInfo" aria-live="polite"></div></div>
+    </div>
+    <div class="box qz" id="quiz"></div>
+    <div class="box">
+     <h3>ಓದುಗರ ಸಮೀಕ್ಷೆ</h3><p id="pollQ"></p>
+     <div class="poll" id="poll"></div>
+     <p class="note" style="opacity:.8">ಮಾದರಿ ಮತಗಳು. ನಿಮ್ಮ ಮತ ಈ ಸಾಧನದಲ್ಲಿ ಮಾತ್ರ ಉಳಿಯುತ್ತದೆ.</p>
+    </div>
+   </div>
+  </div>
+ </section>
+
+ <section class="sec wrap" id="contests" aria-labelledby="h-ct">
+  <div class="sh"><div><h2 id="h-ct">ಸ್ಪರ್ಧೆಗಳು</h2><p>ನಿಮ್ಮ ಅಡುಗೆಮನೆಯ ಕಥೆಗೆ ವೇದಿಕೆ. ಕೊನೆಯ ದಿನಾಂಕ ಮುಗಿಯುವ ಮುನ್ನ ಭಾಗವಹಿಸಿ.</p></div></div>
+  <div class="cgrid" id="cgrid"></div>
+  <p class="note" style="color:var(--muted)">ಸ್ಪರ್ಧೆಗಳು, ಬಹುಮಾನ ಮತ್ತು ದಿನಾಂಕಗಳು ವಿನ್ಯಾಸ ಮಾದರಿ.</p>
+ </section>
+
+ <section class="sec wrap" aria-labelledby="h-news">
+  <div class="news">
+   <div><h2 id="h-news">ಪ್ರತಿ ಭಾನುವಾರ ಒಂದು ರುಚಿ ಪತ್ರ</h2><p style="margin:10px 0 0;color:var(--muted)">ಮೂರು ರೆಸಿಪಿ, ಒಂದು ಕಥೆ, ಒಂದು ಸ್ಪರ್ಧೆ. ನಿಮ್ಮ ಇನ್‌ಬಾಕ್ಸ್‌ಗೆ.</p></div>
+   <form id="newsForm"><input type="email" id="newsEmail" required placeholder="ನಿಮ್ಮ ಇಮೇಲ್" aria-label="ಇಮೇಲ್"><button class="btn k" type="submit">ಚಂದಾದಾರರಾಗಿ</button><p class="msg" id="newsMsg" aria-live="polite"></p></form>
+  </div>
+ </section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="fgrid" id="fgrid"></div>
+  <div class="fb">
+   <div><svg class="logo" viewBox="0 0 171 38" role="img" aria-label="ಪ್ರಜಾವಾಣಿ"><use href="#pv-logo"/></svg><div style="margin-top:6px">ಆಹಾರ ವಿಹಾರ: ಪ್ರಜಾವಾಣಿಯ ಆಹಾರ ತಾಣ · ವಿನ್ಯಾಸ ಮಾದರಿ</div></div>
+   <div>ಛಾಯಾಚಿತ್ರಗಳು: ವಿಕಿಮೀಡಿಯಾ ಕಾಮನ್ಸ್ ಮುಕ್ತ ಪರವಾನಗಿ</div>
+  </div>
+  <details class="cr"><summary>ಚಿತ್ರ ಕೃಪೆ ಮತ್ತು ಪರವಾನಗಿ</summary><ol id="credits"></ol></details>
+ </div>
+</footer>
+
+<div class="ov" id="reader" hidden role="dialog" aria-modal="true" aria-label="ರೆಸಿಪಿ"><div class="sheet" id="sheet"></div></div>
+<div class="dlg" id="search" hidden role="dialog" aria-modal="true" aria-label="ಹುಡುಕಿ"><div class="pane"><div style="display:flex;gap:10px"><input class="sin" id="sIn" placeholder="ರೆಸಿಪಿ, ಖಾದ್ಯ ಅಥವಾ ವಿಭಾಗ ಹುಡುಕಿ" aria-label="ಹುಡುಕಿ"><button class="ib" data-close aria-label="ಮುಚ್ಚಿ"><svg><use href="#i-x"/></svg></button></div><div class="sres" id="sRes"></div></div></div>
+<div class="dabov" id="dabOv" hidden role="dialog" aria-modal="true" aria-label="ವಿಭಾಗಗಳ ಒಗ್ಗರಣೆ ಡಬ್ಬಿ"><button class="ib dclose" data-close aria-label="ಮುಚ್ಚಿ"><svg><use href="#i-x"/></svg></button><div class="dabov-in"><nav class="dn" id="dnOv" aria-label="ಆಹಾರ ವಿಭಾಗಗಳು"></nav><div class="dpan" id="dpOv" aria-live="polite"></div></div></div>
+<div class="drawer" id="drawer" hidden role="dialog" aria-modal="true" aria-label="ಮೆನು"><div class="pane" id="drawerPane"></div></div>
+<div class="dlg" id="enter" hidden role="dialog" aria-modal="true" aria-label="ಸ್ಪರ್ಧೆ ಅರ್ಜಿ"><div class="pane" id="enterPane"></div></div>
+<div class="viewer" id="viewer" hidden role="dialog" aria-modal="true" aria-label="ವೆಬ್ ಸ್ಟೋರಿ">
+ <button class="vside" id="wsPrev" aria-label="ಹಿಂದಿನ ಸ್ಟೋರಿ"><svg><use href="#i-l"/></svg></button>
+ <div class="vframe" id="vframe"></div>
+ <button class="vside" id="wsNext" aria-label="ಮುಂದಿನ ಸ್ಟೋರಿ"><svg><use href="#i-r"/></svg></button>
+</div>
+
+<script src="credits.js"></script>
+<script src="data1.js"></script>
+<script src="data2.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,394 @@
+{
+ "hero": {
+  "t": "Meal BananaLeaf.JPG",
+  "a": "Jpatokal",
+  "l": "CC BY-SA 4.0",
+  "u": "https://commons.wikimedia.org/wiki/File:Meal_BananaLeaf.JPG",
+  "w": 1920,
+  "h": 1277
+ },
+ "oota": {
+  "t": "A Thali, famous South Indian meal served on a banana leaf.jpg",
+  "a": "Melanie M",
+  "l": "CC BY 2.0",
+  "u": "https://commons.wikimedia.org/wiki/File:A_Thali,_famous_South_Indian_meal_served_on_a_banana_leaf.jpg",
+  "w": 1280,
+  "h": 960
+ },
+ "jolada": {
+  "t": "Jolada rotti making - Stage05.jpg",
+  "a": "Reema Jalihal",
+  "l": "CC BY-SA 4.0",
+  "u": "https://commons.wikimedia.org/wiki/File:Jolada_rotti_making_-_Stage05.jpg",
+  "w": 1280,
+  "h": 1284
+ },
+ "ennegai": {
+  "t": "Stuffed Eggplant curry.jpg",
+  "a": "Tanyadesigan",
+  "l": "CC BY-SA 4.0",
+  "u": "https://commons.wikimedia.org/wiki/File:Stuffed_Eggplant_curry.jpg",
+  "w": 1280,
+  "h": 825
+ },
+ "neerdosa": {
+  "t": "Neer Dosa (ನೀರು ದೋಸೆ).jpg",
+  "a": "Yakshitha",
+  "l": "CC BY-SA 4.0",
+  "u": "https://commons.wikimedia.org/wiki/File:Neer_Dosa_(%E0%B2%A8%E0%B3%80%E0%B2%B0%E0%B3%81_%E0%B2%A6%E0%B3%8B%E0%B2%B8%E0%B3%86).jpg",
+  "w": 1280,
+  "h": 916
+ },
+ "akkirotti": {
+  "t": "ಅಕ್ಕಿ ರೊಟ್ಟಿ .jpg",
+  "a": "Lakshmi Vijayadas",
+  "l": "CC BY-SA 4.0",
+  "u": "https://commons.wikimedia.org/wiki/File:%E0%B2%85%E0%B2%95%E0%B3%8D%E0%B2%95%E0%B2%BF_%E0%B2%B0%E0%B3%8A%E0%B2%9F%E0%B3%8D%E0%B2%9F%E0%B2%BF_.jpg",
+  "w": 1280,
+  "h": 960
+ },
+ "bbb": {
+  "t": "Bisi Bele Bath.jpg",
+  "a": "Devika.pujari",
+  "l": "CC0",
+  "u": "https://commons.wikimedia.org/wiki/File:Bisi_Bele_Bath.jpg",
+  "w": 1280,
+  "h": 960
+ },
+ "huruli": {
+  "t": "Sa-horsegram.jpg",
+  "a": "Sanjay Acharya",
+  "l": "CC BY-SA 3.0",
+  "u": "https://commons.wikimedia.org/wiki/File:Sa-horsegram.jpg",
+  "w": 1280,
+  "h": 854
+ },
+ "mysorepak": {
+  "t": "Mysore pak.jpg",
+  "a": "Charles Haynes",
+  "l": "CC BY-SA 2.0",
+  "u": "https://commons.wikimedia.org/wiki/File:Mysore_pak.jpg",
+  "w": 1280,
+  "h": 853
+ },
+ "pickle": {
+  "t": "Mango Pickle in pot.jpg",
+  "a": "Saileshpat",
+  "l": "CC BY-SA 4.0",
+  "u": "https://commons.wikimedia.org/wiki/File:Mango_Pickle_in_pot.jpg",
+  "w": 1024,
+  "h": 768
+ },
+ "appemidi": {
+  "t": "APPEMIDI1.jpg",
+  "a": "Vikashegde",
+  "l": "CC BY-SA 4.0",
+  "u": "https://commons.wikimedia.org/wiki/File:APPEMIDI1.jpg",
+  "w": 1024,
+  "h": 682
+ },
+ "xmascake": {
+  "t": "Slice of Christmas cake (8368296861).jpg",
+  "a": "James Petts from London, England",
+  "l": "CC BY-SA 2.0",
+  "u": "https://commons.wikimedia.org/wiki/File:Slice_of_Christmas_cake_(8368296861).jpg",
+  "w": 1280,
+  "h": 960
+ },
+ "biryani": {
+  "t": "Donne Chicken Biryani.jpg",
+  "a": "AnshXAmolik",
+  "l": "CC BY-SA 4.0",
+  "u": "https://commons.wikimedia.org/wiki/File:Donne_Chicken_Biryani.jpg",
+  "w": 712,
+  "h": 412
+ },
+ "kosambari": {
+  "t": "Kosambari.jpg",
+  "a": "Bhavana Homecook",
+  "l": "CC BY-SA 4.0",
+  "u": "https://commons.wikimedia.org/wiki/File:Kosambari.jpg",
+  "w": 1280,
+  "h": 960
+ },
+ "sprouts": {
+  "t": "Sprouts Salad with Corn.JPG",
+  "a": "Kumawat10",
+  "l": "CC BY-SA 4.0",
+  "u": "https://commons.wikimedia.org/wiki/File:Sprouts_Salad_with_Corn.JPG",
+  "w": 1280,
+  "h": 720
+ },
+ "ragi": {
+  "t": "RAGI MUDDE.JPG",
+  "a": "Vsigamany",
+  "l": "CC BY-SA 4.0",
+  "u": "https://commons.wikimedia.org/wiki/File:RAGI_MUDDE.JPG",
+  "w": 1280,
+  "h": 853
+ },
+ "ragisaaru": {
+  "t": "Ragi mudde Karnataka DSC0006.jpg",
+  "a": "Maina Bosco",
+  "l": "CC BY-SA 4.0",
+  "u": "https://commons.wikimedia.org/wiki/File:Ragi_mudde_Karnataka_DSC0006.jpg",
+  "w": 750,
+  "h": 828
+ },
+ "avalakki": {
+  "t": "Curd Rice.jpg",
+  "a": "Sudharshan Shanmugasundaram",
+  "l": "CC BY-SA 4.0",
+  "u": "https://commons.wikimedia.org/wiki/File:Curd_Rice.jpg",
+  "w": 1280,
+  "h": 970
+ },
+ "salad": {
+  "t": "Bowl of vegetable salad 001.jpg",
+  "a": "Suyash Dwivedi",
+  "l": "CC BY-SA 4.0",
+  "u": "https://commons.wikimedia.org/wiki/File:Bowl_of_vegetable_salad_001.jpg",
+  "w": 1280,
+  "h": 720
+ },
+ "millet": {
+  "t": "Varagu Arisi Pongal With Coocunt Chutney.jpg",
+  "a": "HHarinisrinivasan",
+  "l": "CC BY-SA 4.0",
+  "u": "https://commons.wikimedia.org/wiki/File:Varagu_Arisi_Pongal_With_Coocunt_Chutney.jpg",
+  "w": 1280,
+  "h": 960
+ },
+ "avare": {
+  "t": "Starr-121108-0712-Lablab purpureus-seeds and pods-Pali o Waipio-Maui (25077705302).jpg",
+  "a": "Forest and Kim Starr",
+  "l": "CC BY 3.0 us",
+  "u": "https://commons.wikimedia.org/wiki/File:Starr-121108-0712-Lablab_purpureus-seeds_and_pods-Pali_o_Waipio-Maui_(25077705302).jpg",
+  "w": 1280,
+  "h": 960
+ },
+ "sabudana": {
+  "t": "Sabudana Khichdi-Jogeshwari,Mumbai-Maharashtra-001.jpg",
+  "a": "Hari Tejas Iyer",
+  "l": "CC BY-SA 4.0",
+  "u": "https://commons.wikimedia.org/wiki/File:Sabudana_Khichdi-Jogeshwari,Mumbai-Maharashtra-001.jpg",
+  "w": 1280,
+  "h": 1280
+ },
+ "ambli": {
+  "t": "Raggi java.jpg",
+  "a": "ప్రశాంతి",
+  "l": "CC BY-SA 4.0",
+  "u": "https://commons.wikimedia.org/wiki/File:Raggi_java.jpg",
+  "w": 1280,
+  "h": 1711
+ },
+ "ragidosa": {
+  "t": "Ragi Dosa Mumbai.jpg",
+  "a": "Pradeep717",
+  "l": "CC BY-SA 4.0",
+  "u": "https://commons.wikimedia.org/wiki/File:Ragi_Dosa_Mumbai.jpg",
+  "w": 1280,
+  "h": 961
+ },
+ "chitranna": {
+  "t": "Chitranna and Payasa.jpg",
+  "a": "Radhikapavan",
+  "l": "CC BY-SA 4.0",
+  "u": "https://commons.wikimedia.org/wiki/File:Chitranna_and_Payasa.jpg",
+  "w": 1280,
+  "h": 892
+ },
+ "unde": {
+  "t": "DatesLaddu.jpg",
+  "a": "Subhransuphotography",
+  "l": "CC BY-SA 4.0",
+  "u": "https://commons.wikimedia.org/wiki/File:DatesLaddu.jpg",
+  "w": 1280,
+  "h": 866
+ },
+ "gadbad": {
+  "t": "Gadbad Ice cream at Charcoals Restaurant Moodbidri, Mangalore.jpg",
+  "a": "Yakshitha",
+  "l": "CC BY-SA 4.0",
+  "u": "https://commons.wikimedia.org/wiki/File:Gadbad_Ice_cream_at_Charcoals_Restaurant_Moodbidri,_Mangalore.jpg",
+  "w": 1035,
+  "h": 1959
+ },
+ "pudding": {
+  "t": "Caramel custard PK020.jpg",
+  "a": "PallaviKhale",
+  "l": "CC BY-SA 4.0",
+  "u": "https://commons.wikimedia.org/wiki/File:Caramel_custard_PK020.jpg",
+  "w": 843,
+  "h": 843
+ },
+ "bananacake": {
+  "t": "Sliced Filipino Homemade Banana Bread.jpg",
+  "a": "Joost Nusselder",
+  "l": "CC BY 2.0",
+  "u": "https://commons.wikimedia.org/wiki/File:Sliced_Filipino_Homemade_Banana_Bread.jpg",
+  "w": 750,
+  "h": 750
+ },
+ "amla": {
+  "t": "Amla juice.jpg",
+  "a": "Gems Keerthiga",
+  "l": "CC BY-SA 4.0",
+  "u": "https://commons.wikimedia.org/wiki/File:Amla_juice.jpg",
+  "w": 1280,
+  "h": 960
+ },
+ "dabba": {
+  "t": "Populapette.jpg",
+  "a": "మురళీకృష్ణ ముసునూరి",
+  "l": "CC BY-SA 4.0",
+  "u": "https://commons.wikimedia.org/wiki/File:Populapette.jpg",
+  "w": 1280,
+  "h": 1342
+ },
+ "idli": {
+  "t": "Idli Sambar.JPG",
+  "a": "Soumya dey at English Wikipedia",
+  "l": "CC BY-SA 3.0",
+  "u": "https://commons.wikimedia.org/wiki/File:Idli_Sambar.JPG",
+  "w": 800,
+  "h": 600
+ },
+ "crockery": {
+  "t": "Chicken cooked in clay pot.jpg",
+  "a": "Kangkan Goswami",
+  "l": "CC BY-SA 4.0",
+  "u": "https://commons.wikimedia.org/wiki/File:Chicken_cooked_in_clay_pot.jpg",
+  "w": 1280,
+  "h": 960
+ },
+ "curryleaf": {
+  "t": "20260317 Murraya koenigii 02.jpg",
+  "a": "Flocci Nivis",
+  "l": "CC BY 4.0",
+  "u": "https://commons.wikimedia.org/wiki/File:20260317_Murraya_koenigii_02.jpg",
+  "w": 1280,
+  "h": 720
+ },
+ "risotto": {
+  "t": "Mushroom and Leek Risotto (49535206656).jpg",
+  "a": "spurekar",
+  "l": "CC BY 2.0",
+  "u": "https://commons.wikimedia.org/wiki/File:Mushroom_and_Leek_Risotto_(49535206656).jpg",
+  "w": 1280,
+  "h": 854
+ },
+ "brownie": {
+  "t": "Brownie IMG 001.jpg",
+  "a": "Phadke09",
+  "l": "CC BY-SA 4.0",
+  "u": "https://commons.wikimedia.org/wiki/File:Brownie_IMG_001.jpg",
+  "w": 1280,
+  "h": 853
+ },
+ "pandi": {
+  "t": "Pandi Curry.jpg",
+  "a": "Rupak76",
+  "l": "CC BY-SA 4.0",
+  "u": "https://commons.wikimedia.org/wiki/File:Pandi_Curry.jpg",
+  "w": 1280,
+  "h": 1010
+ },
+ "masaladosa": {
+  "t": "Masala dosa 01.jpg",
+  "a": "Marajozkee",
+  "l": "CC BY-SA 4.0",
+  "u": "https://commons.wikimedia.org/wiki/File:Masala_dosa_01.jpg",
+  "w": 1280,
+  "h": 788
+ },
+ "holige": {
+  "t": "Holige1.JPG",
+  "a": "Irrigator",
+  "l": "CC BY-SA 4.0",
+  "u": "https://commons.wikimedia.org/wiki/File:Holige1.JPG",
+  "w": 1280,
+  "h": 960
+ },
+ "korirotti": {
+  "t": "Gujje da Kori Saar Rotti.jpg",
+  "a": "Vaidehi Pujary",
+  "l": "CC BY-SA 4.0",
+  "u": "https://commons.wikimedia.org/wiki/File:Gujje_da_Kori_Saar_Rotti.jpg",
+  "w": 1280,
+  "h": 1024
+ },
+ "fishcurry": {
+  "t": "Meen curry 2.JPG",
+  "a": "Kalakki at Malayalam Wikipedia",
+  "l": "CC BY-SA 2.5",
+  "u": "https://commons.wikimedia.org/wiki/File:Meen_curry_2.JPG",
+  "w": 1280,
+  "h": 960
+ },
+ "patrode": {
+  "t": "Arbi-colocasia-pakoda-fritters.jpg",
+  "a": "Vivekpat30",
+  "l": "CC BY-SA 4.0",
+  "u": "https://commons.wikimedia.org/wiki/File:Arbi-colocasia-pakoda-fritters.jpg",
+  "w": 1200,
+  "h": 800
+ },
+ "bennedosa": {
+  "t": "Davanagere Benne Dosa.jpg",
+  "a": "Ravi Dwivedi",
+  "l": "CC BY-SA 4.0",
+  "u": "https://commons.wikimedia.org/wiki/File:Davanagere_Benne_Dosa.jpg",
+  "w": 1280,
+  "h": 960
+ },
+ "kesaribath": {
+  "t": "Karnataka Sweet Kesari Bath.png",
+  "a": "Manjeshwari poet mysore",
+  "l": "CC BY-SA 4.0",
+  "u": "https://commons.wikimedia.org/wiki/File:Karnataka_Sweet_Kesari_Bath.png",
+  "w": 1001,
+  "h": 994
+ },
+ "coffee": {
+  "t": "South Indian Filter Kaapi aka Coffee 04.jpg",
+  "a": "Nizil Shah",
+  "l": "CC BY-SA 4.0",
+  "u": "https://commons.wikimedia.org/wiki/File:South_Indian_Filter_Kaapi_aka_Coffee_04.jpg",
+  "w": 1280,
+  "h": 964
+ },
+ "ugadi": {
+  "t": "Ugadi festival meal with holige, Hubballi 2025.jpg",
+  "a": "Reema Jalihal",
+  "l": "CC BY-SA 4.0",
+  "u": "https://commons.wikimedia.org/wiki/File:Ugadi_festival_meal_with_holige,_Hubballi_2025.jpg",
+  "w": 1280,
+  "h": 1528
+ },
+ "idlivada": {
+  "t": "Idli and Medu Vada.JPG",
+  "a": "OdetomyLife",
+  "l": "CC BY-SA 4.0",
+  "u": "https://commons.wikimedia.org/wiki/File:Idli_and_Medu_Vada.JPG",
+  "w": 1280,
+  "h": 960
+ },
+ "dabba2": {
+  "t": "Spices in an Indian kitchen.JPG",
+  "a": "Dharmadhyaksha",
+  "l": "CC BY-SA 3.0",
+  "u": "https://commons.wikimedia.org/wiki/File:Spices_in_an_Indian_kitchen.JPG",
+  "w": 1280,
+  "h": 960
+ },
+ "kalchatti": {
+  "t": "Veluthampi Memorial Museum Kalchatti Stone.jpg",
+  "a": "Akhilan",
+  "l": "CC BY-SA 4.0",
+  "u": "https://commons.wikimedia.org/wiki/File:Veluthampi_Memorial_Museum_Kalchatti_Stone.jpg",
+  "w": 1280,
+  "h": 1250
+ }
+}
