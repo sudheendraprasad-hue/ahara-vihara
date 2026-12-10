@@ -429,3 +429,26 @@ details.cr a{color:var(--muted);overflow-wrap:anywhere}
 @media (prefers-reduced-motion:reduce){.dabbtn .mini g{animation:none}}
 .dabov .dn,.dabov .dpan{grid-area:auto}
 @media (max-width:440px){.sep,.brand{display:none}}
+
+/* Ruchi wordmark */
+.brand{display:inline-flex;align-items:baseline;gap:7px}
+.brand b{font-weight:inherit;font-size:26px;background:linear-gradient(100deg,var(--kokum),#e2542c 70%,#f08a00);-webkit-background-clip:text;background-clip:text;color:transparent}
+.brand i{font-family:Georgia,"Times New Roman",serif;font-style:italic;font-size:14px;letter-spacing:.22em;color:var(--muted,#7a6a66)}
+.hero h1.ruchi{position:relative;display:inline-grid;justify-items:start;margin:22px 0 18px;line-height:.9;text-shadow:none}
+.ruchi .rk{position:relative;font-family:var(--display);font-size:clamp(104px,13vw,196px);padding:0 .08em .06em 0;background:linear-gradient(100deg,#fff3c4 0%,#ffd04a 28%,#f4b400 46%,#ff7a3d 72%,#f0607f 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;filter:drop-shadow(0 6px 22px rgba(0,0,0,.5))}
+.ruchi .rk::before{content:attr(data-t);position:absolute;left:0;top:0;z-index:-1;transform:translate(.05em,.05em);background:none;-webkit-text-fill-color:transparent;-webkit-text-stroke:2px rgba(255,255,255,.75)}
+.ruchi .ren{justify-self:end;margin:-.55em .2em 0 0;font-family:Georgia,"Times New Roman",serif;font-style:italic;font-size:clamp(26px,3vw,42px);letter-spacing:.32em;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.6)}
+.ruchi .swash{width:100%;height:clamp(14px,1.8vw,24px);margin-top:4px;overflow:visible}
+.ruchi .swash path{fill:none;stroke:var(--tur);stroke-width:7;stroke-linecap:round;stroke-dasharray:420;stroke-dashoffset:420;animation:draw 1.4s .4s ease-out forwards}
+.ruchi .steam{position:absolute;left:4%;top:-.3em;width:clamp(48px,5.5vw,80px);transform:translateY(-70%)}
+.ruchi .steam path{fill:none;stroke:rgba(255,255,255,.75);stroke-width:3.5;stroke-linecap:round;animation:rise 3.2s ease-in-out infinite}
+.ruchi .steam path:nth-child(2){animation-delay:.6s}.ruchi .steam path:nth-child(3){animation-delay:1.2s}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes rise{0%{opacity:0;transform:translateY(10px)}40%{opacity:1}100%{opacity:0;transform:translateY(-14px)}}
+@media (prefers-reduced-motion:reduce){.ruchi .swash path{animation:none;stroke-dashoffset:0}.ruchi .steam path{animation:none;opacity:.7}}
+@media (max-width:600px){.brand b{font-size:22px}.brand i{display:none}}
+@media (max-width:440px){.sep,.brand{display:none}}
+.hero h1.ruchi{display:grid;width:fit-content}
+.ruchi .rk{filter:drop-shadow(0 2px 3px rgba(60,10,20,.7)) drop-shadow(0 8px 26px rgba(0,0,0,.55))}
+.hero h1.ruchi::before{content:"";position:absolute;z-index:-1;inset:-18% -22% -10% -14%;background:radial-gradient(ellipse at 45% 50%,rgba(26,6,10,.78) 0%,rgba(26,6,10,.5) 45%,rgba(26,6,10,0) 72%);pointer-events:none}
+.hero h1.ruchi{isolation:isolate}
